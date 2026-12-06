@@ -1,0 +1,1 @@
+* Pasos de instalación del proyecto Pokemon Manager
