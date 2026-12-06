@@ -18,7 +18,7 @@ class EntrenadorAdmin(admin.ModelAdmin):
 @admin.register(EspeciePokemon)
 class EspeciePokemonAdmin(admin.ModelAdmin):
     list_display = ('id', 'nombre', 'numero_pokedex')
-
+    search_fields = ("nombre",)
 
 @admin.register(Pokemoncapturado)
 class PokemoncapturadoAdmin(admin.ModelAdmin):
